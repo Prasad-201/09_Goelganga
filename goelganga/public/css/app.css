@@ -1,0 +1,75 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial;
+    
+}
+
+.navbar {
+    height: 60px;
+    background: rgba(0,1,1,0.7);
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.sidebar {
+    width: 220px;
+    background: grey;
+    min-height: 100vh;
+    color: white;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: #374151;
+}
+
+.content {
+    padding: 20px;
+    flex: 1;
+}
+
+.nav{
+    background-color: beige;
+    display: grid;
+    color: antiquewhite;
+    text-decoration: none;
+    position:relative;
+}
+
+.navbar .navbar-brand {
+    color: red !important;
+    background-color: aliceblue;
+    padding: 2px;
+    border-radius: 5px;
+}
+
+.container{
+    margin-top: 100px;
+    background-color: aliceblue;
+    padding: 30px;
+}
+
+.form-step {
+    display: none;
+    padding: 30px;
+
+}
+
+.form-step.active {
+    display: block;
+}
+
+
+
