@@ -48,8 +48,7 @@ class DashboardController extends Controller
             (float) ($validated['maintenance'] ?? 0) +
             (float) ($validated['gst'] ?? 0);
 
-        // OPTIONAL: auto-calculate agreement cost
-        // $validated['agreement_cost'] = $validated['area'] * $validated['rate'];
+        
 
         // Save data
         FlatCostSheet::create(array_merge($validated, [
